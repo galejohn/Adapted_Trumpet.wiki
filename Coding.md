@@ -170,76 +170,14 @@ light.setPixelColor(2, 0x000000)
 
 Servo Connector RJ45 Pinout – controller side 
 
-Pin 
+| Pin | Color | Description |
+| :-- | :---- | :---------- |
+| 1   | white/orange | GND |
+| 2   | orange | Servo1 sgnal |
+| 3   | white/green | GND |
+| 4   | blue | Servo3 signal |
+| 5   | white/blue | GND |
+| 6   | green | Servo2 signal |
+| 7   | brown & white/brown | +5V |
+| 8   | brown | +5V |
 
-Color 
-
-Description 
-
-1 
-
-white/orange 
-
-GND 
-
-2 
-
-orange 
-
-Servo1 signal 
-
-3 
-
-white/green 
-
-GND 
-
-4 
-
-blue 
-
-Servo3 signal 
-
-5 
-
-white/blue 
-
-GND 
-
-6 
-
-green 
-
-Servo2 signal 
-
-7 
-
-brown & 
-
-white/brown 
-
-+5V 
-
-+5V 
-
-8 
-
-brown 
-
-+5V 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
