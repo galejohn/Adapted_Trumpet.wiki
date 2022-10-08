@@ -168,7 +168,7 @@ light.setPixelColor(2, 0x000000)
 
  
 
-Servo Connector RJ45 Pinout
+## Servo Connector RJ45 Pinout
 
 | Pin | Color | Description |
 | :-- | :---- | :---------- |
