@@ -118,13 +118,13 @@ valveState = valveLUT[index]
 
 if (valveState & 1) { 
 
-crickit.servo1.setAngle(0) // go to down position
+crickit.servo1.setAngle(5) // go to down position
 
 light.setPixelColor(0, 0xffff00) // turn on its CPX neopixel 
 
 } else { 
 
-crickit.servo1.setAngle(45) // go to up position
+crickit.servo1.setAngle(55) // go to up position
 
 light.setPixelColor(0, 0x000000) // turn off its CPX neopixel
 
@@ -132,13 +132,13 @@ light.setPixelColor(0, 0x000000) // turn off its CPX neopixel
 
 if (valveState & 2) { 
 
-crickit.servo2.setAngle(0) 
+crickit.servo2.setAngle(5) 
 
 light.setPixelColor(1, 0xffff00) 
 
 } else { 
 
-crickit.servo2.setAngle(45) 
+crickit.servo2.setAngle(55) 
 
 light.setPixelColor(1, 0x000000) 
 
@@ -146,13 +146,13 @@ light.setPixelColor(1, 0x000000)
 
 if (valveState & 4) { 
 
-crickit.servo3.setAngle(45) 
+crickit.servo3.setAngle(65) // servo3 is mounted flipped, so it has to rotate the other direction for UP and DOWN
 
 light.setPixelColor(2, 0xffff00) 
 
 } else { 
 
-crickit.servo3.setAngle(0) 
+crickit.servo3.setAngle(11) 
 
 light.setPixelColor(2, 0x000000) 
 
